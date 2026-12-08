@@ -1,0 +1,45 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Dataset - do not upload raw dataset
+dataset/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Keep project model artifacts
+!models/
+!models/*.keras
+!models/*.json
